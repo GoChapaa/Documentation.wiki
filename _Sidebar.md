@@ -1,3 +1,3 @@
 [home](home)
 
-[Description](Description)
+[Description](Gochapaa-Wallet)
